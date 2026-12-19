@@ -92,7 +92,7 @@ flatpak:
 npmRebuild: true
 
 toolsets:
-  appimage: "1.0.3"
+  appimage: "1.0.2"
 
 publish:
   provider: github
